@@ -1,3 +1,6 @@
+import { useParams } from 'react-router-dom'
+
 export default function Movie(){
-    return <h1></h1>
+    const{ movie } = useParams ()
+    return <h1>(movie)</h1>
 }
