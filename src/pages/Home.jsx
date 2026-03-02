@@ -1,11 +1,11 @@
-import { useState } from 'react'
+import { useState } from "react"
 
 export default function Home(){
     const [search, setSearch] = useState()
 
     const baseUrl = `http://www.omdbapi.com/?s=${search}&apikey=`
     //IKKE GJØR SÅNN!!!!!
-    const apiKey = 'c5e9c7a0'
+    const apiKey = import.meta.env.VITE_APP_API_KEY
 
 
     const getMovies = async()=>{
